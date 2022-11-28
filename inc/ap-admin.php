@@ -1,14 +1,7 @@
 <?php
 defined( 'ASSET_PRELOADER_PLUGIN_DIR' ) || exit; // Exit if accessed directly
 
-
-if(
-  isset( $_GET['action'] ) && 'edit' === sanitize_text_field( $_GET['action'] )
-  || ( isset( $_SERVER['REQUEST_URI'] ) && false !== strpos( sanitize_text_field( $_SERVER['REQUEST_URI'] ),'post-new.php' ) )
-){
-  require ASSET_PRELOADER_PLUGIN_DIR . '/inc/ap-metaboxes.php';
-}
-
+require ASSET_PRELOADER_PLUGIN_DIR . '/inc/ap-metaboxes.php';
 
 if( wp_doing_ajax() ){
   require_once ASSET_PRELOADER_PLUGIN_DIR.'/inc/ap-ajax-admin.php';

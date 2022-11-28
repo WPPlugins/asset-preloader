@@ -1,6 +1,6 @@
 === Asset Preloader: preload the assets only on the pages where you need it ===
 Tested up to: 6.1
-Stable tag: 0.0.1
+Stable tag: 0.0.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Contributors:      giuse
@@ -40,6 +40,9 @@ Some of the amazing plugins above give you also the opportunity to preload asset
 If you have questions or something doesn't work as expected don't hesitate to open a thread on the <a href="https://wordpress.org/support/plugin/asset-preloader/" target="_blank">Support Forum</a>
 
 == Changelog ==
+
+= 0.0.2 =
+*Fix: meta data not saved in the single backend pages
 
 = 0.0.1 =
 *Initial release
