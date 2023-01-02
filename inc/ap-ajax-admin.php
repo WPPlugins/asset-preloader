@@ -18,7 +18,7 @@ function eos_asset_preloader_save(){
   }
   $opts = get_site_option( 'eos_asset_preloader' );
   $data = $arr['data'];
-  if( $data === implode( "\n",$opts ) ){
+  if( $opts && is_array( $opts ) && $data === implode( "\n",$opts ) ){
     echo 1;
     die();
     exit;
