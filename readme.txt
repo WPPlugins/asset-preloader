@@ -1,9 +1,10 @@
 === Asset Preloader: preload the assets only on the pages where you need it ===
-Tested up to: 6.1
-Stable tag: 0.0.3
+Tested up to: 6.2
+Stable tag: 0.0.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Contributors:      giuse
+Donate link: https://www.buymeacoffee.com/josem
 Requires at least: 4.6
 Requires PHP:      5.6
 Tags:              speed optimization, performance, rendering, http requests order
@@ -40,6 +41,9 @@ Some of the amazing plugins above give you also the opportunity to preload asset
 If you have questions or something doesn't work as expected don't hesitate to open a thread on the <a href="https://wordpress.org/support/plugin/asset-preloader/" target="_blank">Support Forum</a>
 
 == Changelog ==
+
+= 0.0.4 =
+*Fix: post meta not working if global settings are empty
 
 = 0.0.3 =
 *Fix: error when saving global settings

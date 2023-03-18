@@ -6,7 +6,7 @@ Author: Jose Mortellaro
 Author URI: https://josemortellaro.com
 Domain Path: /languages/
 Text Domain: jm-ap
-Version: 0.0.3
+Version: 0.0.4
 */
 /*  This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -47,7 +47,7 @@ add_action( 'wp_head',function(){
     $urls = $single_urls && is_array( $single_urls ) && !empty( $single_urls ) ? $single_urls : $urls;
   }
   $opts = get_site_option( 'eos_asset_preloader' );
-  $urls = $opts && is_array( $opts ) && !empty( $opts ) ? array_merge( $opts,$urls ) : '';
+  $urls = $opts && is_array( $opts ) && !empty( $opts ) ? array_merge( $opts,$urls ) : $urls;
   if( !empty( $urls ) ){
     $urls = array_unique( $urls );
     foreach( $urls as $url ){
