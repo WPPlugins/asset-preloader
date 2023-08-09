@@ -3,7 +3,7 @@ defined( 'ASSET_PRELOADER_PLUGIN_DIR' ) || exit; // Exit if accessed directly
 
 //Add metabox
 function eos_ap_add_meta_box(){
-	if( apply_filters( 'edit_post',true ) ){
+	if( current_user_can( 'manage_options' ) ){
 		$post_types = get_post_types( array( 'publicly_queryable' => true,'public' => true ) );
 		if( isset( $post_types['attachment'] ) ){
 			unset( $post_types['attachment'] );
@@ -47,6 +47,8 @@ function eos_ap_save_meta_box_data( $post_id,$post ) {
     return;
   }
   if( !isset( $_POST['asset-preloader-textarea'] ) || !isset( $_POST['eos_ap_meta_boxes_nonce'] ) || ! wp_verify_nonce( sanitize_text_field( $_POST['eos_ap_meta_boxes_nonce'] ),'eos_ap_meta_boxes_nonce' ) ) return;
+	
   update_post_meta( $post->ID,'_eos_asset_preloader',array_map( 'sanitize_textarea_field',explode( "\n",$_POST['asset-preloader-textarea'] ) ) );
+  
 }
 add_action( 'save_post', 'eos_ap_save_meta_box_data',10,2 );
