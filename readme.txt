@@ -1,5 +1,5 @@
 === Asset Preloader: preload the assets only on the pages where you need it ===
-Tested up to: 7.2
+Tested up to: 6.5
 Stable tag: 0.0.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -36,15 +36,8 @@ You will find a section in each single page and post in the backend, but also a 
 For better speed performance, of course, don't forget to use a caching plugin like  <a href="https://wordpress.org/plugins/w3-total-cache/">W3 Total Cache</a>, <a href="https://wordpress.org/plugins/wp-fastest-cache/">WP Fastest Cache</a>, <a href="https://wordpress.org/plugins/wp-optimize/">WP Optimize</a>, <a href="https://wordpress.org/plugins/comet-cache/">Comet Cache</a>, <a href="https://wordpress.org/plugins/cache-enabler/">Cache Enabler</a>, <a href="https://wordpress.org/plugins/hyper-cache/">Hyper Cache</a>, <a href="https://wordpress.org/plugins/wp-super-cache/">WP Super Cache</a>, <a href="https://wordpress.org/plugins/litespeed-cache/">LiteSpeed Cache</a>, <a href="https://wordpress.org/plugins/sg-cachepress/">SiteGround Optmizer</a>
 Some of the amazing plugins above give you also the opportunity to preload assets, but not per page. This is why we created Asset Preloader.
 
-
-
-== Customization ==
-
-If you have special requirements or advanced use cases, the author offers custom solutions tailored to your setup.
-For speed optimization, integration support, or consulting, feel free to get in touch via our <a href="https://josemortellaro.com/speed-optimization/">Speed Optimization Services page</a>.
-
-
-
+== Help ==
+If you have questions or something doesn't work as expected don't hesitate to open a thread on the <a href="https://wordpress.org/support/plugin/asset-preloader/" target="_blank">Support Forum</a>
 
 == Changelog ==
 
