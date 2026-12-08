@@ -23,6 +23,7 @@ add_action( 'admin_menu',function(){
 function eos_ap_menu__page_callback(){
   $value = get_site_option( 'eos_asset_preloader' );
   $value = $value && is_array( $value ) ? implode( PHP_EOL,array_unique( $value ) ) : '';
+  $upload_dir_array = wp_get_upload_dir();
   wp_nonce_field( 'eos-asset-preloader-nonce','eos-asset-preloader-nonce' );
   ?>
   <style id="asset-preloader-css">
@@ -46,7 +47,7 @@ function eos_ap_menu__page_callback(){
   <section id="asset-preloader">
     <div>
       <p><label for="asset-preloader-textarea"><?php esc_html_e( 'Write the URL of the assets that you want to preload on every page. Separate them by a return line','asset-preloader' ); ?></label></p>
-  		<p><?php esc_html_e( 'Use the media attribute if you want to specify what media/device the asset should be preloaded for. E.g. media="(min-width: 601px)"','asset-preloader' ); ?></p>
+  		<p><?php esc_html_e( 'Use the media attribute if you want to specify what media/device the asset should be preloaded for. E.g.: ' . esc_url( $upload_dir_array['baseurl'] ) . date ( '/Y/m' ) . '/your-image.jpg media="(min-width: 601px)"','asset-preloader' ); ?></p>
       <p><textarea id="asset-preloader-textarea" name="asset-preloader-textarea" style="width:100%;min-height:200px"><?php echo esc_html( $value ); ?></textarea></p>
     </div>
     <div style="margin-top:32px">

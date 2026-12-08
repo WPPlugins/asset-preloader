@@ -1,6 +1,6 @@
 === Asset Preloader: preload the assets only on the pages where you need it ===
-Tested up to: 6.5
-Stable tag: 0.0.6
+Tested up to: 7.2
+Stable tag: 0.0.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Contributors:      giuse
@@ -36,16 +36,26 @@ You will find a section in each single page and post in the backend, but also a 
 For better speed performance, of course, don't forget to use a caching plugin like  <a href="https://wordpress.org/plugins/w3-total-cache/">W3 Total Cache</a>, <a href="https://wordpress.org/plugins/wp-fastest-cache/">WP Fastest Cache</a>, <a href="https://wordpress.org/plugins/wp-optimize/">WP Optimize</a>, <a href="https://wordpress.org/plugins/comet-cache/">Comet Cache</a>, <a href="https://wordpress.org/plugins/cache-enabler/">Cache Enabler</a>, <a href="https://wordpress.org/plugins/hyper-cache/">Hyper Cache</a>, <a href="https://wordpress.org/plugins/wp-super-cache/">WP Super Cache</a>, <a href="https://wordpress.org/plugins/litespeed-cache/">LiteSpeed Cache</a>, <a href="https://wordpress.org/plugins/sg-cachepress/">SiteGround Optmizer</a>
 Some of the amazing plugins above give you also the opportunity to preload assets, but not per page. This is why we created Asset Preloader.
 
-== Help ==
-If you have questions or something doesn't work as expected don't hesitate to open a thread on the <a href="https://wordpress.org/support/plugin/asset-preloader/" target="_blank">Support Forum</a>
+
+
+== Customization ==
+
+If you have special requirements or advanced use cases, the author offers custom solutions tailored to your setup.
+For speed optimization, integration support, or consulting, feel free to get in touch via our <a href="https://josemortellaro.com/speed-optimization/">Speed Optimization Services page</a>.
+
+
+
 
 == Changelog ==
 
+= 0.0.7 =
+*Enhanced: Example in the backend
+
 = 0.0.6 =
-* Checked: WordPress v. 6.4
+*Checked: WordPress v. 6.4
 
 = 0.0.5 =
-* Fix: conflict with WPML
+*Fix: conflict with WPML
 
 = 0.0.4 =
 *Fix: post meta not working if global settings are empty

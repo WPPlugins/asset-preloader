@@ -28,10 +28,11 @@ function eos_ap_meta_box_callback( $post ){
   $value = get_post_meta( $post->ID,'_eos_asset_preloader',true );
   $value = $value && is_array( $value ) ? implode( PHP_EOL,array_unique( $value ) ) : '';
   wp_nonce_field( 'eos_ap_meta_boxes_nonce','eos_ap_meta_boxes_nonce' );
+  $upload_dir_array = wp_get_upload_dir();
   ?>
   <div id="asset-preloader">
     <p><label for="asset-preloader-textarea"><?php esc_html_e( 'Write the URL of the assets that you want to preload when visiting this page. Separate them by a return line','asset-preloader' ); ?></label></p>
-		<p><?php esc_html_e( 'Use the media attribute if you want to specify what media/device the asset should be preloaded for. E.g. media="(min-width: 601px)"','asset-preloader' ); ?></p>
+		<p><?php esc_html_e( 'Use the media attribute if you want to specify what media/device the asset should be preloaded for. E.g.: ' . esc_url( $upload_dir_array['baseurl'] ) . date ( '/Y/m' ) . '/your-image.jpg media="(min-width: 601px)"','asset-preloader' ); ?></p>
     <p><textarea id="asset-preloader-textarea" name="asset-preloader-textarea" style="width:100%;min-height:200px"><?php echo esc_html( $value ); ?></textarea></p>
   </div>
 	<?php
